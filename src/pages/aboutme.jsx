@@ -9,7 +9,7 @@ import { projects } from "../data/projects";
 const skillCategories = [
   {
     label: "Languages",
-    skills: ["C", "C++", "Dart", "JavaScript", "Python", "PHP"],
+    skills: ["C", "C++", "Dart", "JavaScript", "TypeScript", "Python", "PHP"],
   },
   {
     label: "Web & Frameworks",
@@ -21,7 +21,7 @@ const skillCategories = [
   },
   {
     label: "Databases",
-    skills: ["MySQL", "MongoDB", "MS SQL Server", "Oracle", "MS Access"],
+    skills: ["PostgreSQL", "MySQL", "MongoDB", "MS SQL Server", "Oracle", "MS Access"],
   },
   {
     label: "Dev Tools",

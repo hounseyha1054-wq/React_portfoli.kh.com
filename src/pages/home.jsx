@@ -45,7 +45,7 @@ const skillGroups = [
   {
     icon: Code2,
     label: "Languages",
-    skills: ["C", "C++", "Dart", "JavaScript", "Python", "PHP"],
+    skills: ["C", "C++", "Dart", "JavaScript", "TypeScript", "Python", "PHP"],
   },
   {
     icon: Layers,
@@ -60,7 +60,7 @@ const skillGroups = [
   {
     icon: Database,
     label: "Databases",
-    skills: ["MySQL", "MongoDB", "MS SQL Server", "Oracle", "MS Access"],
+    skills: ["PostgreSQL", "MySQL", "MongoDB", "MS SQL Server", "Oracle", "MS Access"],
   },
   {
     icon: Wrench,

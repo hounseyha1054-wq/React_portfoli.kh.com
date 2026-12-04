@@ -1,3 +1,5 @@
+import smileHrImg from "../assets/smile-hr.jpg";
+
 export const projects = [
   {
     id: 1,
@@ -93,7 +95,7 @@ export const projects = [
       "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=800&q=80",
     tech: ["Python", "Flask", "SQLite", "Tailwind CSS"],
     link: "https://github.com/hounseyha1054-wq/StudentGuidance.com",
-    featured: true,
+    featured: false,
   },
   {
     id: 9,
@@ -104,6 +106,17 @@ export const projects = [
     image:
       "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80",
     tech: ["Flutter", "Dart", "REST API"],
+    link: "https://github.com/hounseyha1054-wq",
+    featured: true,
+  },
+  {
+    id: 10,
+    title: "Smile HR",
+    category: "Web App",
+    description:
+      "A full-stack HR management system built with TypeScript, Node.js, and PostgreSQL for managing employees, attendance, leave requests, and payroll.",
+    image: smileHrImg,
+    tech: ["TypeScript", "Node.js", "PostgreSQL"],
     link: "https://github.com/hounseyha1054-wq",
     featured: true,
   },

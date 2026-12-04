@@ -35,13 +35,13 @@ const services = [
     icon: Server,
     title: "Backend Development",
     desc: "Build secure and scalable backend systems and REST APIs using Node.js, Express, and Laravel.",
-    tags: ["Node.js", "Express.js", "Laravel", "PHP", "REST API"],
+    tags: ["Node.js", "TypeScript", "Express.js", "Laravel", "PHP", "REST API"],
   },
   {
     icon: Database,
     title: "Database Design",
     desc: "Design and manage reliable schemas for web and mobile apps across SQL and NoSQL databases.",
-    tags: ["MySQL", "MongoDB", "MS SQL Server", "Oracle"],
+    tags: ["PostgreSQL", "MySQL", "MongoDB", "MS SQL Server", "Oracle"],
   },
   {
     icon: Bot,
