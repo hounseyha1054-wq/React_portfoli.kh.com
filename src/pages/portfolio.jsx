@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import AOS from "aos";
 import "aos/dist/aos.css";
-import { ArrowRight, ArrowUpRight, FolderGit2 } from "lucide-react";
+import { ArrowRight, ArrowUpRight, FolderGit2, ExternalLink } from "lucide-react";
 import { projectCategories, projects } from "../data/projects";
 
 function Portfolio() {
@@ -94,7 +94,18 @@ function Portfolio() {
                 </div>
 
                 {/* Desktop hover CTA */}
-                <div className="hidden md:block absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">
+                <div className="hidden md:flex flex-col gap-2 absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">
+                  {project.liveDemo && (
+                    <a
+                      href={project.liveDemo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-center gap-2 w-full py-2.5 bg-violet-600 text-white font-semibold rounded-2xl text-sm hover:bg-violet-500 active:scale-95 transition-all"
+                    >
+                      <ExternalLink className="w-4 h-4" />
+                      Live Demo
+                    </a>
+                  )}
                   <a
                     href={project.link}
                     target="_blank"
@@ -127,7 +138,18 @@ function Portfolio() {
                   ))}
                 </div>
 
-                <div className="pt-4 border-t border-white/10">
+                <div className="pt-4 border-t border-white/10 flex items-center gap-4">
+                  {project.liveDemo && (
+                    <a
+                      href={project.liveDemo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-sm font-medium text-violet-400 hover:text-violet-300 transition-colors"
+                    >
+                      Live Demo
+                      <ExternalLink className="w-4 h-4" />
+                    </a>
+                  )}
                   <a
                     href={project.link}
                     target="_blank"

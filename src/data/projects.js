@@ -83,6 +83,7 @@ export const projects = [
       "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&q=80",
     tech: ["React.js", "Tailwind CSS", "Node.js"],
     link: "https://github.com/hounseyha1054-wq/EmerRaldWebsit.com",
+    liveDemo: "https://emer-rald-websit-com-kfhz.vercel.app/",
     featured: true,
   },
   {
@@ -118,6 +119,7 @@ export const projects = [
     image: smileHrImg,
     tech: ["TypeScript", "Node.js", "PostgreSQL"],
     link: "https://github.com/hounseyha1054-wq",
+    liveDemo: "https://hr-msys-kh.vercel.app/login",
     featured: true,
   },
 ];
