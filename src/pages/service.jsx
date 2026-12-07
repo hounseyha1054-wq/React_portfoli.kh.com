@@ -17,7 +17,7 @@ const services = [
     icon: Code2,
     title: "Web Development",
     desc: "Build modern, responsive, and fast websites using React.js, Vue.js, and Tailwind CSS.",
-    tags: ["React.js", "Vue.js", "Tailwind CSS", "HTML5 / CSS3"],
+    tags: ["React.js", "Next.js", "Vue.js", "Tailwind CSS", "HTML5 / CSS3"],
   },
   {
     icon: Palette,

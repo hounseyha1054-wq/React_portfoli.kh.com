@@ -52,7 +52,7 @@ const skillGroups = [
   {
     icon: Layers,
     label: "Web & Frameworks",
-    skills: ["HTML5", "CSS3", "React.js", "Vue.js", "Tailwind CSS", "Node.js", "Express.js", "Laravel"],
+    skills: ["HTML5", "CSS3", "React.js", "Next.js", "Vue.js", "Tailwind CSS", "Node.js", "Express.js", "Laravel"],
   },
   {
     icon: Smartphone,
