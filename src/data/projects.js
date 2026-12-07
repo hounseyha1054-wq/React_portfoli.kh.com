@@ -96,7 +96,7 @@ export const projects = [
       "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=800&q=80",
     tech: ["Python", "Flask", "SQLite", "Tailwind CSS"],
     link: "https://github.com/hounseyha1054-wq/StudentGuidance.com",
-    featured: false,
+    featured: true,
   },
   {
     id: 9,
@@ -108,7 +108,7 @@ export const projects = [
       "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80",
     tech: ["Flutter", "Dart", "REST API"],
     link: "https://github.com/hounseyha1054-wq",
-    featured: true,
+    featured: false,
   },
   {
     id: 10,
