@@ -11,6 +11,8 @@ import {
   Cpu,
   Database,
   Download,
+  ExternalLink,
+  FolderGit2,
   GraduationCap,
   Layers,
   MapPin,
@@ -356,15 +358,27 @@ function Home() {
                       </span>
                     ))}
                   </div>
-                  <a
-                    href={project.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-sm font-medium text-zinc-200 hover:text-violet-400 transition-colors"
-                  >
-                    View on GitHub
-                    <ArrowUpRight className="w-4 h-4" />
-                  </a>
+                  {project.liveDemo ? (
+                    <a
+                      href={project.liveDemo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-sm font-medium text-violet-400 hover:text-violet-300 transition-colors"
+                    >
+                      Live Demo
+                      <ExternalLink className="w-4 h-4" />
+                    </a>
+                  ) : (
+                    <a
+                      href={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-sm font-medium text-zinc-200 hover:text-violet-400 transition-colors"
+                    >
+                      View on GitHub
+                      <ArrowUpRight className="w-4 h-4" />
+                    </a>
+                  )}
                 </div>
               </div>
             ))}
