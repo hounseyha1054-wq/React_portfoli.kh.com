@@ -94,8 +94,8 @@ function Portfolio() {
                 </div>
 
                 {/* Desktop hover CTA */}
-                <div className="hidden md:flex flex-col gap-2 absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">
-                  {project.liveDemo && (
+                <div className="hidden md:flex absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">
+                  {project.liveDemo ? (
                     <a
                       href={project.liveDemo}
                       target="_blank"
@@ -105,16 +105,17 @@ function Portfolio() {
                       <ExternalLink className="w-4 h-4" />
                       Live Demo
                     </a>
+                  ) : (
+                    <a
+                      href={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-center gap-2 w-full py-2.5 bg-white text-zinc-950 font-semibold rounded-2xl text-sm hover:bg-zinc-100 active:scale-95 transition-all"
+                    >
+                      <FolderGit2 className="w-4 h-4" />
+                      View on GitHub
+                    </a>
                   )}
-                  <a
-                    href={project.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center justify-center gap-2 w-full py-2.5 bg-white text-zinc-950 font-semibold rounded-2xl text-sm hover:bg-zinc-100 active:scale-95 transition-all"
-                  >
-                    <FolderGit2 className="w-4 h-4" />
-                    View on GitHub
-                  </a>
                 </div>
               </div>
 
@@ -138,8 +139,8 @@ function Portfolio() {
                   ))}
                 </div>
 
-                <div className="pt-4 border-t border-white/10 flex items-center gap-4">
-                  {project.liveDemo && (
+                <div className="pt-4 border-t border-white/10">
+                  {project.liveDemo ? (
                     <a
                       href={project.liveDemo}
                       target="_blank"
@@ -149,16 +150,17 @@ function Portfolio() {
                       Live Demo
                       <ExternalLink className="w-4 h-4" />
                     </a>
+                  ) : (
+                    <a
+                      href={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-sm font-medium text-zinc-200 hover:text-violet-400 transition-colors"
+                    >
+                      View on GitHub
+                      <ArrowUpRight className="w-4 h-4" />
+                    </a>
                   )}
-                  <a
-                    href={project.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-sm font-medium text-zinc-200 hover:text-violet-400 transition-colors"
-                  >
-                    View on GitHub
-                    <ArrowUpRight className="w-4 h-4" />
-                  </a>
                 </div>
               </div>
             </article>
