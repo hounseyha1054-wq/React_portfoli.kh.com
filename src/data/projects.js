@@ -26,18 +26,6 @@ export const projects = [
     featured: false,
   },
   {
-    id: 3,
-    title: "Instagram Clone",
-    category: "Mobile App",
-    description:
-      "A Flutter social media app featuring a photo feed, stories bar, and profile screens.",
-    image:
-      "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=800&q=80",
-    tech: ["Flutter", "Dart"],
-    link: "https://github.com/hounseyha1054-wq",
-    featured: false,
-  },
-  {
     id: 4,
     title: "Hotel Management System",
     category: "Backend System",
