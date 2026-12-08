@@ -122,6 +122,18 @@ export const projects = [
     liveDemo: "https://hr-msys-kh.vercel.app/login",
     featured: true,
   },
+  {
+    id: 11,
+    title: "Personal Expense Tracker",
+    category: "Mobile App",
+    description:
+      "A Flutter mobile app that helps users track daily income and expenses, visualize spending habits with charts, and manage budgets — backed by Firebase for auth and MongoDB for data storage.",
+    image:
+      "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=80",
+    tech: ["Flutter", "Dart", "Firebase", "MongoDB"],
+    link: "https://github.com/hounseyha1054-wq",
+    featured: false,
+  },
 ];
 
 export const projectCategories = [
