@@ -120,6 +120,7 @@ export const projects = [
       "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=80",
     tech: ["Flutter", "Dart", "Firebase", "MongoDB"],
     link: "https://github.com/hounseyha1054-wq",
+    liveDemo: "https://personal-expense-tracker-three-zeta.vercel.app/",
     featured: false,
   },
 ];
