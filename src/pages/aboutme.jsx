@@ -35,7 +35,6 @@ const skillCategories = [
 
 const stats = [
   { value: `${projects.length}+`, label: "Projects Built" },
-  { value: "2+", label: "Happy Clients" },
   { value: "3+", label: "Years Learning" },
   { value: "100%", label: "Commitment" },
 ];
@@ -145,7 +144,7 @@ function AboutMe() {
       {/* ── STATS ── */}
       <section className="py-14 border-y border-white/10" data-aos="fade-up">
         <div className="max-w-6xl mx-auto px-6">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+          <div className="grid grid-cols-3 gap-6 text-center">
             {stats.map((stat) => (
               <div
                 key={stat.label}
