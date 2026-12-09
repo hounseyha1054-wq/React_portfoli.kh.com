@@ -121,6 +121,7 @@ export const projects = [
     image: studentGuidanceImg,
     tech: ["Python", "Flask", "PostgreSQL", "JavaScript", "Bootstrap", "Firebase Auth"],
     link: "https://github.com/hounseyha1054-wq/Guidance-Student.com.kh",
+    liveDemo: "https://guidance-studentcomkh-frontend.vercel.app/",
     featured: false,
   },
 ];
