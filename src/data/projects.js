@@ -1,4 +1,5 @@
 import smileHrImg from "../assets/smile-hr.jpg";
+import studentGuidanceImg from "../assets/student-guidance.jpg";
 
 export const projects = [
   {
@@ -110,6 +111,17 @@ export const projects = [
     link: "https://github.com/hounseyha1054-wq",
     liveDemo: "https://hr-msys-kh.vercel.app/login",
     featured: true,
+  },
+  {
+    id: 12,
+    title: "Student Guidance System",
+    category: "Web App",
+    description:
+      "A career guidance expert system for students: a 69-question assessment across 10 career fields recommends matching careers with salary, skills, and education. Includes student, teacher, and admin dashboards, Google sign-in, and English/Khmer language support.",
+    image: studentGuidanceImg,
+    tech: ["Python", "Flask", "PostgreSQL", "JavaScript", "Bootstrap", "Firebase Auth"],
+    link: "https://github.com/hounseyha1054-wq/Guidance-Student.com.kh",
+    featured: false,
   },
 ];
 
